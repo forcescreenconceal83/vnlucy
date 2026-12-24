@@ -1,0 +1,12 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+fastapi
+uvicorn
+httpx
+langchain
+langchain-core
+langchain-ollama
+langchain-openai
+pydantic
+python-dotenv
+streamlit
+plotly
